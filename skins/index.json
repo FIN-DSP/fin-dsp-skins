@@ -4,7 +4,463 @@
       "file": "fin-dsp-classic.wsz",
       "name": "FIN-DSP Classic",
       "author": "FIN-DSP",
-      "note": "Home-made starter skin \u2014 green on black Winamp-classic homage."
+      "note": "Home-made starter skin — green on black Winamp-classic homage."
+    },
+    {
+      "file": "73.wsz",
+      "name": "73",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "A-01.wsz",
+      "name": "A 01",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "AntiMatter_UD.wsz",
+      "name": "AntiMatter UD",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Atlantida_2.wsz",
+      "name": "Atlantida 2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "BWD_MediaTower-V2.wsz",
+      "name": "BWD MediaTower V2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "BWR.wsz",
+      "name": "BWR",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Bento Classified.wsz",
+      "name": "Bento Classified",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Blue_Hi-Fi.wsz",
+      "name": "Blue Hi Fi",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Catubi_3000.wsz",
+      "name": "Catubi 3000",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Contrast1-0_1124130177.wsz",
+      "name": "Contrast1 0 1124130177",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Cramers_Sony_Discman.wsz",
+      "name": "Cramers Sony Discman",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Dark_Materia.wsz",
+      "name": "Dark Materia",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "DeadScarlett_by_wilians.wsz",
+      "name": "DeadScarlett by wilians",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Digitanium3.wsz",
+      "name": "Digitanium3",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Expensive_Hi-Fi_1.2.wsz",
+      "name": "Expensive Hi Fi 1.2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "ForumSK.wsz.wsz",
+      "name": "ForumSK",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "GalvanizeRetrograde1-0.wsz",
+      "name": "GalvanizeRetrograde1 0",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Grand_Royal_Number_Two.wsz",
+      "name": "Grand Royal Number Two",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "IBM.wsz",
+      "name": "IBM",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Fruity Loops.zip",
+      "name": "KGP Fruity Loops",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_MACamp.zip",
+      "name": "KGP MACamp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Neoclassic.zip",
+      "name": "KGP Neoclassic",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Steam.zip",
+      "name": "KGP Steam",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Vista.zip",
+      "name": "KGP Vista",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_WMP_10.zip",
+      "name": "KGP WMP 10",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_WMP_11.zip",
+      "name": "KGP WMP 11",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Win98.zip",
+      "name": "KGP Win98",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_Windows_XP_Royal.zip",
+      "name": "KGP Windows XP Royal",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KGP_iTuned_Revisited.zip",
+      "name": "KGP iTuned Revisited",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "KalaK_Amp_BLUE.wsz",
+      "name": "KalaK Amp BLUE",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Kore.zip",
+      "name": "Kore",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Lightfield.wsz",
+      "name": "Lightfield",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Merci_ef_Thilde_3.wsz",
+      "name": "Merci ef Thilde 3",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "NJOY_Blue_v2.2.wsz",
+      "name": "NJOY Blue v2.2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "NJOY_Green_v2.2.wsz",
+      "name": "NJOY Green v2.2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "NJOY_Red_v2.2.wsz",
+      "name": "NJOY Red v2.2",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Nemish.zip",
+      "name": "Nemish",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Nucleo_AlienMind.wsz",
+      "name": "Nucleo AlienMind",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Open_Season.wsz",
+      "name": "Open Season",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Orace_Signature_Amp.wsz",
+      "name": "Orace Signature Amp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Philips_Replicamp_II.wsz",
+      "name": "Philips Replicamp II",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "PioneerWood2-10.zip",
+      "name": "PioneerWood2 10",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Plastyk.wsz",
+      "name": "Plastyk",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Procyon_v1.wsz",
+      "name": "Procyon v1",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Rain_Forest.wsz",
+      "name": "Rain Forest",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "SeaMaster.zip",
+      "name": "SeaMaster",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "SkinnersAtlas1.wsz",
+      "name": "SkinnersAtlas1",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "TRiNiTY.wsz",
+      "name": "TRiNiTY",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Taurus.wsz",
+      "name": "Taurus",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Tiger_Brushed.wsz",
+      "name": "Tiger Brushed",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "VirtualWinter.wsz",
+      "name": "VirtualWinter",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "VirtualWinter_v21.wsz",
+      "name": "VirtualWinter v21",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Washington_DC.wsz",
+      "name": "Washington DC",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "WinAmp_Longhorn_Inspiriat.wsz",
+      "name": "WinAmp Longhorn Inspiriat",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Winamp3SkinFor29.wsz",
+      "name": "Winamp3SkinFor29",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "WinampMP11.wsz",
+      "name": "WinampMP11",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Winamp_Media_Player_10.wsz",
+      "name": "Winamp Media Player 10",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "WindowsMediaPlayer1-0.wsz",
+      "name": "WindowsMediaPlayer1 0",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "Zaxon_v5.wsz",
+      "name": "Zaxon v5",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "__Organica__.wsz",
+      "name": "Organica",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "aevo_-_Ayumi_Hamasaki.wsz",
+      "name": "aevo Ayumi Hamasaki",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "alphaamp.ZIP",
+      "name": "alphaamp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "arcticamp.wsz",
+      "name": "arcticamp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "cloverclassic1-0.wsz",
+      "name": "cloverclassic1 0",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "coober_polyp_wa.wsz",
+      "name": "coober polyp wa",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "cyanian_by_wilians.wsz",
+      "name": "cyanian by wilians",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "detone_blue.zip",
+      "name": "detone blue",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "detone_green.zip",
+      "name": "detone green",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "eXquisiteDragonsEdit1-0.zip",
+      "name": "eXquisiteDragonsEdit1 0",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "hcdev.wsz",
+      "name": "hcdev",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "iTunes_6_Winamp.wsz",
+      "name": "iTunes 6 Winamp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "mac8amp.wsz",
+      "name": "mac8amp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "mmii-2002.wsz",
+      "name": "mmii 2002",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "n3ON_.wsz",
+      "name": "n3ON",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "winamp_classic.wsz",
+      "name": "winamp classic",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
+    },
+    {
+      "file": "wmp.zip",
+      "name": "wmp",
+      "author": "QMMP",
+      "note": "Winamp 2.x skin from the QMMP skins archive."
     }
   ]
 }
